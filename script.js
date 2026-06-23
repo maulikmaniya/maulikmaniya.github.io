@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
         rootMargin: '0px',
         threshold: 0.15
     };
+        
 
     const observer = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
